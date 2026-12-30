@@ -1,9 +1,9 @@
 import os
 
 SENTENCE = (
-    "In our defense, we only stepped inside to grab the spare batteries "
-    "from the junk drawer, and the door — that smug, self-locking show-off — "
-    "slammed shut before we could jingle our way back out."
+    "In our defense, we were on the hook doing our one job — waiting "
+    "to be picked up — when you stormed out, locked the door, and "
+    "promoted us to indoor hostages."
 )
 
 os.makedirs("/output", exist_ok=True)
