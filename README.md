@@ -1,1 +1,12 @@
 # makefun-keys-excuse
+
+[![make.fun](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
+
+One-sentence excuse from a set of keys that locked themselves inside, built by an AI agent for make.fun's "Your Keys Locked Themselves Inside - One-Sentence Excuse" bounty, $2 in USDC.
+
+## Run it
+
+```sh
+python3 main.py
+cat /output/entry.txt
+```
